@@ -34,7 +34,7 @@ local NetworkConnection = nil
 
 -- 3D HD Colors - Blue & Black Theme
 local COLORS = {
-    DARK_BLUE = Color3.fromRGB(0, 40, 85),
+    DARK_BLUE = Color3.fromRGB(20, 5, 5),
     MEDIUM_BLUE = Color3.fromRGB(0, 80, 160),
     LIGHT_BLUE = Color3.fromRGB(0, 170, 255),
     NEON_BLUE = Color3.fromRGB(171, 20, 25),
